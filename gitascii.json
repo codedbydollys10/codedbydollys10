@@ -5,15 +5,17 @@
       "name": "Surveillance-header Widget",
       "position": {
         "x": 0,
-        "y": 0
+        "y": 40
       },
       "size": {
         "width": 800,
-        "height": 528
+        "height": 522
       },
       "config": {
-        "accentColor": "#55ffff",
-        "customTitle": "Surveillance Header"
+        "accentColor": "#00ffff",
+        "customTitle": "Surveillance Header",
+        "customBio": "",
+        "secondaryColor": "#ff00ff"
       },
       "locked": false,
       "visible": true,
@@ -21,35 +23,15 @@
       "instanceId": "widget_1797241867526_0"
     },
     {
-      "widgetId": "surveillance-telemetry",
-      "name": "Surveillance-telemetry Widget",
-      "position": {
-        "x": 10,
-        "y": 417
-      },
-      "size": {
-        "width": 780,
-        "height": 420
-      },
-      "config": {
-        "accentColor": "#55ffff",
-        "customTitle": "Terminal Telemetry"
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 2,
-      "instanceId": "widget_1797241867526_1"
-    },
-    {
       "widgetId": "surveillance-feeds",
       "name": "Surveillance-feeds Widget",
       "position": {
         "x": 0,
-        "y": 849
+        "y": 562
       },
       "size": {
-        "width": 780,
-        "height": 190
+        "width": 800,
+        "height": 202
       },
       "config": {
         "accentColor": "#55ffff",
@@ -74,7 +56,7 @@
       "name": "Premium-ascii-insights Widget",
       "position": {
         "x": 0,
-        "y": 1051
+        "y": 764
       },
       "size": {
         "width": 400,
@@ -98,8 +80,8 @@
       "widgetId": "premium-ascii-dev-score",
       "name": "Premium-ascii-dev-score Widget",
       "position": {
-        "x": 380,
-        "y": 1063
+        "x": 400,
+        "y": 786
       },
       "size": {
         "width": 400,
@@ -123,7 +105,7 @@
       "name": "Codeweb-showcase-cards Widget",
       "position": {
         "x": 0,
-        "y": 1347
+        "y": 1052
       },
       "size": {
         "width": 800,
@@ -139,14 +121,36 @@
       "widgetId": "views-counter",
       "name": "Views-counter Widget",
       "position": {
-        "x": 290,
-        "y": 1591
+        "x": 264,
+        "y": 1288
       },
       "size": {
         "width": 200,
         "height": 80
       },
-      "config": {},
+      "config": {
+        "backgroundColor": "#060606"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_0534958d-117b-4831-81f1-c73edf1d791c",
+      "widgetId": "surveillance-title",
+      "name": "Surveillance-title Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 40
+      },
+      "config": {
+        "accentColor": "#55ffff",
+        "customTitle": "Surveillance Section Title"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 7
