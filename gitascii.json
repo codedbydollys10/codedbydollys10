@@ -84,39 +84,6 @@
       "zIndex": 7
     },
     {
-      "instanceId": "widget_714215dc-acc3-4091-8548-06a3e7d36ba4",
-      "widgetId": "surveillance-loadout",
-      "name": "Surveillance-loadout Widget",
-      "position": {
-        "x": 4,
-        "y": 1024
-      },
-      "size": {
-        "width": 792,
-        "height": 216
-      },
-      "config": {
-        "accentColor": "#c5ff4a",
-        "customTitle": "Daily Loadout",
-        "displayMode": "both",
-        "languages": [
-          "TypeScript",
-          "Jupyter Notebook",
-          "JavaScript",
-          "Java",
-          "C",
-          "C++",
-          "Python"
-        ],
-        "backgroundColor": "transparent",
-        "animationType": "typewriter",
-        "animationPreviewKey": 2
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 6
-    },
-    {
       "instanceId": "widget_caf6aef2-36d4-4f41-b3d7-5a996053d0c3",
       "widgetId": "github-readme-stats",
       "name": "Github-readme-stats Widget",
