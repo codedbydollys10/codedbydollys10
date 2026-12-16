@@ -1,7 +1,17 @@
+
 name: Update GitAscii
 
 on:
   workflow_dispatch:
+
+  push:
+    branches:
+      - gitascii
+    paths:
+      - gitascii.json
+
+  schedule:
+    - cron: "17 0 * * *"
 
 permissions:
   contents: write
