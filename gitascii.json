@@ -3,8 +3,14 @@
     {
       "widgetId": "surveillance-header",
       "name": "Surveillance-header Widget",
-      "position": { "x": 0, "y": 51 },
-      "size": { "width": 796, "height": 546 },
+      "position": {
+        "x": 0,
+        "y": 51
+      },
+      "size": {
+        "width": 796,
+        "height": 546
+      },
       "config": {
         "accentColor": "#c5ff4a",
         "customTitle": "Surveillance Header",
@@ -28,8 +34,14 @@
     {
       "widgetId": "surveillance-feeds",
       "name": "Surveillance-feeds Widget",
-      "position": { "x": 4, "y": 602 },
-      "size": { "width": 792, "height": 202 },
+      "position": {
+        "x": 4,
+        "y": 602
+      },
+      "size": {
+        "width": 792,
+        "height": 202
+      },
       "config": {
         "accentColor": "#c5ff4a",
         "customTitle": "Surveillance Social Feeds",
@@ -48,48 +60,17 @@
       "instanceId": "widget_1797241867526_2"
     },
     {
-      "instanceId": "widget_16ffab8c-8efe-45d7-9b50-d93033c3d172",
-      "widgetId": "premium-ascii-insights",
-      "name": "Premium-ascii-insights Widget",
-      "position": { "x": 0, "y": 1892 },
-      "size": { "width": 336, "height": 336 },
-      "config": {
-        "lockAspectRatio": true,
-        "transparentBackground": true,
-        "backgroundColor": "transparent",
-        "accentColor": "#c5ff4a",
-        "secondaryColor": "#c5ff",
-        "borderColor": "#c5ff4a",
-        "animated": true
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 5
-    },
-    {
-      "instanceId": "widget_4cf3feaa-8402-45e1-ad63-bc538d94aecf",
-      "widgetId": "premium-ascii-dev-score",
-      "name": "Premium-ascii-dev-score Widget",
-      "position": { "x": 440, "y": 1880 },
-      "size": { "width": 360, "height": 360 },
-      "config": {
-        "lockAspectRatio": true,
-        "transparentBackground": true,
-        "backgroundColor": "transparent",
-        "accentColor": "#c5ff4a",
-        "secondaryColor": "#c5f",
-        "borderColor": "#c5ff4a"
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 5
-    },
-    {
       "instanceId": "widget_0534958d-117b-4831-81f1-c73edf1d791c",
       "widgetId": "surveillance-title",
       "name": "Surveillance-title Widget",
-      "position": { "x": 0, "y": 0 },
-      "size": { "width": 796, "height": 40 },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 796,
+        "height": 40
+      },
       "config": {
         "accentColor": "#c5ff4a",
         "customTitle": "Surveillance Section Title",
@@ -106,8 +87,14 @@
       "instanceId": "widget_714215dc-acc3-4091-8548-06a3e7d36ba4",
       "widgetId": "surveillance-loadout",
       "name": "Surveillance-loadout Widget",
-      "position": { "x": 4, "y": 1674 },
-      "size": { "width": 792, "height": 216 },
+      "position": {
+        "x": 4,
+        "y": 1024
+      },
+      "size": {
+        "width": 792,
+        "height": 216
+      },
       "config": {
         "accentColor": "#c5ff4a",
         "customTitle": "Daily Loadout",
@@ -133,8 +120,14 @@
       "instanceId": "widget_caf6aef2-36d4-4f41-b3d7-5a996053d0c3",
       "widgetId": "github-readme-stats",
       "name": "Github-readme-stats Widget",
-      "position": { "x": 4, "y": 809 },
-      "size": { "width": 396, "height": 210 },
+      "position": {
+        "x": 4,
+        "y": 809
+      },
+      "size": {
+        "width": 396,
+        "height": 210
+      },
       "config": {
         "animationType": "typewriter",
         "animationPreviewKey": 1
@@ -147,8 +140,14 @@
       "instanceId": "widget_1d227b67-3f03-4d79-aa24-38dd05093daf",
       "widgetId": "streak-stats",
       "name": "Streak-stats Widget",
-      "position": { "x": 400, "y": 809 },
-      "size": { "width": 396, "height": 210 },
+      "position": {
+        "x": 400,
+        "y": 809
+      },
+      "size": {
+        "width": 396,
+        "height": 210
+      },
       "config": {
         "animationType": "typewriter",
         "animationPreviewKey": 1
@@ -161,30 +160,20 @@
       "instanceId": "widget_ea4c8044-a0d1-47b2-8e33-6e91d060af90_0",
       "widgetId": "avatar",
       "name": "Avatar Widget (Cópia)",
-      "position": { "x": 16, "y": 80 },
-      "size": { "width": 96, "height": 96 },
-      "config": { "lockAspectRatio": true },
-      "locked": false,
-      "visible": true,
-      "zIndex": 9
-    },
-    {
-      "instanceId": "widget_projects_html_01",
-      "widgetId": "custom-html",
-      "name": "Projects HTML Widget",
-      "position": { "x": 4, "y": 1024 },
-      "size": { "width": 792, "height": 600 },
+      "position": {
+        "x": 16,
+        "y": 80
+      },
+      "size": {
+        "width": 96,
+        "height": 96
+      },
       "config": {
-        "accentColor": "#c5ff4a",
-        "borderColor": "#c5ff4a",
-        "backgroundColor": "transparent",
-        "animationType": "typewriter",
-        "animationPreviewKey": 21,
-        "html": "<div style=\"border:1px solid #c5ff4a;padding:16px;box-sizing:border-box;width:100%;font-family:'JetBrains Mono',monospace;color:#e5e5e5;\"><p style=\"text-align:left;margin:0 0 8px;\"><img src=\"https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1500&color=C5FF4A&width=700&height=40&lines=%3E+PROJECTS;%2F%2F+FEATURED+ENGINEERING+BLUEPRINTS\" alt=\"Projects\" /></p><table width=\"100%\" style=\"border-collapse:collapse;table-layout:fixed;\"><tr><td width=\"50%\" valign=\"top\" style=\"padding:8px;\"><a href=\"https://github.com/codedbydollys10/MineSentinel_AI\"><img src=\"https://github-readme-stats.shion.dev/api/pin/?username=codedbydollys10&repo=MineSentinel_AI&theme=github_dark&bg_color=161B22&title_color=C5FF4A&text_color=F0F6FC&icon_color=C5FF4A&border_color=30363D&show_owner=false\" width=\"100%\" alt=\"MineSentinel AI\" /></a><p style=\"text-align:left;margin:8px 0 0;\"><b><a href=\"https://github.com/codedbydollys10/MineSentinel_AI\" style=\"color:#c5ff4a;\">📡 MineSentinel AI</a></b><br /><sub>Wireless surface sensor network for early warning of mine subsidence, using ESP32 nodes and NRF24L01 radios with ML-based analysis.</sub><br /><code>ESP32</code> &nbsp;<code>NRF24L01</code> &nbsp;<code>IoT</code> &nbsp;<code>Python</code> &nbsp;<code>ML</code></p></td><td width=\"50%\" valign=\"top\" style=\"padding:8px;\"><a href=\"https://github.com/codedbydollys10/GridTwin\"><img src=\"https://github-readme-stats.shion.dev/api/pin/?username=codedbydollys10&repo=GridTwin&theme=github_dark&bg_color=161B22&title_color=C5FF4A&text_color=F0F6FC&icon_color=C5FF4A&border_color=30363D&show_owner=false\" width=\"100%\" alt=\"GridTwin\" /></a><p style=\"text-align:left;margin:8px 0 0;\"><b><a href=\"https://github.com/codedbydollys10/GridTwin\" style=\"color:#c5ff4a;\">⚡ GridTwin</a></b><br /><sub>Digital twin for modelling, simulating and monitoring power grid behaviour.</sub><br /><code>Python</code> &nbsp;<code>Digital Twin</code> &nbsp;<code>Simulation</code></p></td></tr><tr><td width=\"50%\" valign=\"top\" style=\"padding:8px;\"><a href=\"https://github.com/codedbydollys10/_MindCode_\"><img src=\"https://github-readme-stats.shion.dev/api/pin/?username=codedbydollys10&repo=_MindCode_&theme=github_dark&bg_color=161B22&title_color=C5FF4A&text_color=F0F6FC&icon_color=C5FF4A&border_color=30363D&show_owner=false\" width=\"100%\" alt=\"MindCode\" /></a><p style=\"text-align:left;margin:8px 0 0;\"><b><a href=\"https://github.com/codedbydollys10/_MindCode_\" style=\"color:#c5ff4a;\">🧠 MindCode</a></b><br /><sub>Developer-focused project built around smarter, AI-assisted coding.</sub><br /><code>AI</code> &nbsp;<code>Full-Stack</code></p></td><td width=\"50%\" valign=\"top\" style=\"padding:8px;\"><a href=\"https://github.com/codedbydollys10/NewsQuest\"><img src=\"https://github-readme-stats.shion.dev/api/pin/?username=codedbydollys10&repo=NewsQuest&theme=github_dark&bg_color=161B22&title_color=C5FF4A&text_color=F0F6FC&icon_color=C5FF4A&border_color=30363D&show_owner=false\" width=\"100%\" alt=\"NewsQuest\" /></a><p style=\"text-align:left;margin:8px 0 0;\"><b><a href=\"https://github.com/codedbydollys10/NewsQuest\" style=\"color:#c5ff4a;\">📰 NewsQuest</a></b><br /><sub>News discovery app that surfaces and organizes stories for readers.</sub><br /><code>Flutter</code> &nbsp;<code>Dart</code> &nbsp;<code>API</code></p></td></tr></table></div>"
+        "lockAspectRatio": true
       },
       "locked": false,
       "visible": true,
-      "zIndex": 10
+      "zIndex": 9
     }
   ],
   "globalStyles": {
