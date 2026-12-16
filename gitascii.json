@@ -5,17 +5,26 @@
       "name": "Surveillance-header Widget",
       "position": {
         "x": 0,
-        "y": 40
+        "y": 51
       },
       "size": {
-        "width": 800,
-        "height": 522
+        "width": 796,
+        "height": 546
       },
       "config": {
-        "accentColor": "#00ffff",
+        "accentColor": "#c5ff4a",
         "customTitle": "Surveillance Header",
-        "customBio": "",
-        "secondaryColor": "#ff00ff"
+        "customBio": "[ BUILDING | LEARNING | CONTRIBUTING | EXPLORING ]",
+        "secondaryColor": "#c5ff",
+        "backgroundColor": "transparent",
+        "hideBorder": false,
+        "hideDecorations": false,
+        "modeTag": "RETRO CRT",
+        "animationType": "typewriter",
+        "animationPreviewKey": 12,
+        "animationDelay": 150,
+        "quoteText": "> Computer Engineering student passionate about building intelligent systems, scalable web applications, and technology-driven solutions to real-world problems.       > I work across AI/ML and Full-Stack Development, with hands-on experience in IoT and hardware-integrated projects.                                                    > I actively contribute to open-source projects, collaborate with developer communities, and enjoy turning ideas into functional products.                           > Currently exploring startup opportunities, experimenting with new technologies, and looking to build something meaningful from the ground up.",
+        "roleTag": "AI/ML Engineer"
       },
       "locked": false,
       "visible": true,
@@ -26,20 +35,20 @@
       "widgetId": "surveillance-feeds",
       "name": "Surveillance-feeds Widget",
       "position": {
-        "x": 0,
-        "y": 562
+        "x": 4,
+        "y": 602
       },
       "size": {
-        "width": 800,
+        "width": 792,
         "height": 202
       },
       "config": {
-        "accentColor": "#55ffff",
+        "accentColor": "#c5ff4a",
         "customTitle": "Surveillance Social Feeds",
-        "secondaryColor": "#c084fc",
-        "borderColor": "#00ffff",
-        "ledColor": "#ff5555",
-        "backgroundColor": "#060606",
+        "secondaryColor": "#c5f",
+        "borderColor": "#c5ff4a",
+        "ledColor": "#00ff88",
+        "backgroundColor": "transparent",
         "animationType": "typewriter",
         "animationPreviewKey": 17,
         "animationDelay": 0,
@@ -56,19 +65,19 @@
       "name": "Premium-ascii-insights Widget",
       "position": {
         "x": 0,
-        "y": 764
+        "y": 1212
       },
       "size": {
-        "width": 400,
-        "height": 280
+        "width": 336,
+        "height": 336
       },
       "config": {
         "lockAspectRatio": true,
         "transparentBackground": true,
         "backgroundColor": "transparent",
-        "accentColor": "#39c5cf",
-        "secondaryColor": "#58a6ff",
-        "borderColor": "#00ffff",
+        "accentColor": "#c5ff4a",
+        "secondaryColor": "#c5ff",
+        "borderColor": "#c5ff4a",
         "animated": true
       },
       "locked": false,
@@ -80,60 +89,24 @@
       "widgetId": "premium-ascii-dev-score",
       "name": "Premium-ascii-dev-score Widget",
       "position": {
-        "x": 400,
-        "y": 786
+        "x": 440,
+        "y": 1200
       },
       "size": {
-        "width": 400,
-        "height": 250
+        "width": 360,
+        "height": 360
       },
       "config": {
         "lockAspectRatio": true,
         "transparentBackground": true,
         "backgroundColor": "transparent",
-        "accentColor": "#3fb950",
-        "secondaryColor": "#39c5cf",
-        "borderColor": "#00ffff"
+        "accentColor": "#c5ff4a",
+        "secondaryColor": "#c5f",
+        "borderColor": "#c5ff4a"
       },
       "locked": false,
       "visible": true,
       "zIndex": 5
-    },
-    {
-      "instanceId": "widget_01736fa4-3ce4-410a-8c14-ffe1524720ad",
-      "widgetId": "codeweb-showcase-cards",
-      "name": "Codeweb-showcase-cards Widget",
-      "position": {
-        "x": 0,
-        "y": 1052
-      },
-      "size": {
-        "width": 800,
-        "height": 220
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 6
-    },
-    {
-      "instanceId": "widget_c22b2fda-02e0-4e75-bdf3-eb5e4477ddd0",
-      "widgetId": "views-counter",
-      "name": "Views-counter Widget",
-      "position": {
-        "x": 264,
-        "y": 1288
-      },
-      "size": {
-        "width": 200,
-        "height": 80
-      },
-      "config": {
-        "backgroundColor": "#060606"
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 7
     },
     {
       "instanceId": "widget_0534958d-117b-4831-81f1-c73edf1d791c",
@@ -144,28 +117,125 @@
         "y": 0
       },
       "size": {
-        "width": 800,
+        "width": 796,
         "height": 40
       },
       "config": {
-        "accentColor": "#55ffff",
-        "customTitle": "Surveillance Section Title"
+        "accentColor": "#c5ff4a",
+        "customTitle": "Surveillance Section Title",
+        "animationType": "typewriter",
+        "animationPreviewKey": 2,
+        "ledColor": "#ff5555",
+        "borderColor": "#c5ff4a"
       },
       "locked": false,
       "visible": true,
       "zIndex": 7
+    },
+    {
+      "instanceId": "widget_714215dc-acc3-4091-8548-06a3e7d36ba4",
+      "widgetId": "surveillance-loadout",
+      "name": "Surveillance-loadout Widget",
+      "position": {
+        "x": 4,
+        "y": 1024
+      },
+      "size": {
+        "width": 792,
+        "height": 216
+      },
+      "config": {
+        "accentColor": "#c5ff4a",
+        "customTitle": "Daily Loadout",
+        "displayMode": "both",
+        "languages": [
+          "TypeScript",
+          "Jupyter Notebook",
+          "JavaScript",
+          "Java",
+          "C",
+          "C++",
+          "Python"
+        ],
+        "backgroundColor": "transparent",
+        "animationType": "typewriter",
+        "animationPreviewKey": 2
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_caf6aef2-36d4-4f41-b3d7-5a996053d0c3",
+      "widgetId": "github-readme-stats",
+      "name": "Github-readme-stats Widget",
+      "position": {
+        "x": 4,
+        "y": 809
+      },
+      "size": {
+        "width": 396,
+        "height": 210
+      },
+      "config": {
+        "animationType": "typewriter",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_1d227b67-3f03-4d79-aa24-38dd05093daf",
+      "widgetId": "streak-stats",
+      "name": "Streak-stats Widget",
+      "position": {
+        "x": 400,
+        "y": 809
+      },
+      "size": {
+        "width": 396,
+        "height": 210
+      },
+      "config": {
+        "animationType": "typewriter",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
+    },
+    {
+      "instanceId": "widget_ea4c8044-a0d1-47b2-8e33-6e91d060af90_0",
+      "widgetId": "avatar",
+      "name": "Avatar Widget (Cópia)",
+      "position": {
+        "x": 16,
+        "y": 80
+      },
+      "size": {
+        "width": 96,
+        "height": 96
+      },
+      "config": {
+        "lockAspectRatio": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
     }
   ],
   "globalStyles": {
     "backgroundColor": "transparent",
     "textColor": "#e5e5e5",
-    "accentColor": "#55ffff",
-    "borderColor": "#00ffff",
+    "accentColor": "#c5ff4a",
+    "borderColor": "#c5ff4a",
     "fontFamily": "'JetBrains Mono', monospace",
     "borderRadius": 0,
     "padding": 24,
-    "themeMode": "dark",
-    "templateStyle": "rugbedbugg"
+    "themeMode": "light",
+    "templateStyle": "rugbedbugg",
+    "transparentBackground": true
   },
   "templateId": "rugbedbugg"
 }
