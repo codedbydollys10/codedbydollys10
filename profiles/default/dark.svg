@@ -783,7 +783,7 @@
     <text x="20" y="24"><tspan fill="#c5ff4a">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="41"><tspan fill="#c5ff4a">│</tspan>                    <tspan fill="#c5ff4a" font-weight="bold">SCORECARD</tspan>                   <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="58"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#c5ff4a">──────────────────────────────────────────────</tspan><tspan fill="#c5ff4a">│</tspan></text>
-    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">##</tspan><tspan fill="#d0d7de">────────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 11/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
+    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">##</tspan><tspan fill="#d0d7de">────────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 12/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="92"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Open Source   </tspan>[<tspan fill="#c5f">#</tspan><tspan fill="#d0d7de">─────────────</tspan>] <tspan fill="#c5f" font-weight="bold">  9/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="109"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">#</tspan><tspan fill="#d0d7de">─────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold">  4/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="126"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#c5ff4a">#</tspan><tspan fill="#d0d7de">─────────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold">  6/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
@@ -847,7 +847,7 @@
     <text x="20" y="24"><tspan fill="#c5ff4a">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="41"><tspan fill="#c5ff4a">│</tspan>                    <tspan fill="#c5ff4a" font-weight="bold">SCORECARD</tspan>                   <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="58"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#c5ff4a">──────────────────────────────────────────────</tspan><tspan fill="#c5ff4a">│</tspan></text>
-    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">#####</tspan><tspan fill="#d0d7de">─────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 34/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
+    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">#####</tspan><tspan fill="#d0d7de">─────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 35/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="92"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Open Source   </tspan>[<tspan fill="#c5f">####</tspan><tspan fill="#d0d7de">──────────</tspan>] <tspan fill="#c5f" font-weight="bold"> 26/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="109"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">##</tspan><tspan fill="#d0d7de">────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold"> 12/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="126"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#c5ff4a">###</tspan><tspan fill="#d0d7de">───────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 18/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
@@ -863,7 +863,7 @@
     <text x="20" y="24"><tspan fill="#c5ff4a">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="41"><tspan fill="#c5ff4a">│</tspan>                    <tspan fill="#c5ff4a" font-weight="bold">SCORECARD</tspan>                   <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="58"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#c5ff4a">──────────────────────────────────────────────</tspan><tspan fill="#c5ff4a">│</tspan></text>
-    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">######</tspan><tspan fill="#d0d7de">────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 40/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
+    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">######</tspan><tspan fill="#d0d7de">────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 41/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="92"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Open Source   </tspan>[<tspan fill="#c5f">####</tspan><tspan fill="#d0d7de">──────────</tspan>] <tspan fill="#c5f" font-weight="bold"> 30/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="109"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">##</tspan><tspan fill="#d0d7de">────────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold"> 14/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="126"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#c5ff4a">###</tspan><tspan fill="#d0d7de">───────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 21/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
@@ -911,7 +911,7 @@
     <text x="20" y="24"><tspan fill="#c5ff4a">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="41"><tspan fill="#c5ff4a">│</tspan>                    <tspan fill="#c5ff4a" font-weight="bold">SCORECARD</tspan>                   <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="58"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#c5ff4a">──────────────────────────────────────────────</tspan><tspan fill="#c5ff4a">│</tspan></text>
-    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">########</tspan><tspan fill="#d0d7de">──────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 57/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
+    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">########</tspan><tspan fill="#d0d7de">──────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 58/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="92"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Open Source   </tspan>[<tspan fill="#c5f">######</tspan><tspan fill="#d0d7de">────────</tspan>] <tspan fill="#c5f" font-weight="bold"> 43/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="109"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">###</tspan><tspan fill="#d0d7de">───────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold"> 21/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="126"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#c5ff4a">####</tspan><tspan fill="#d0d7de">──────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 30/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
@@ -927,7 +927,7 @@
     <text x="20" y="24"><tspan fill="#c5ff4a">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="41"><tspan fill="#c5ff4a">│</tspan>                    <tspan fill="#c5ff4a" font-weight="bold">SCORECARD</tspan>                   <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="58"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#c5ff4a">──────────────────────────────────────────────</tspan><tspan fill="#c5ff4a">│</tspan></text>
-    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">#########</tspan><tspan fill="#d0d7de">─────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 63/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
+    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">#########</tspan><tspan fill="#d0d7de">─────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 64/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="92"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Open Source   </tspan>[<tspan fill="#c5f">#######</tspan><tspan fill="#d0d7de">───────</tspan>] <tspan fill="#c5f" font-weight="bold"> 47/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="109"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">###</tspan><tspan fill="#d0d7de">───────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold"> 23/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="126"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#c5ff4a">#####</tspan><tspan fill="#d0d7de">─────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 33/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
@@ -943,7 +943,7 @@
     <text x="20" y="24"><tspan fill="#c5ff4a">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="41"><tspan fill="#c5ff4a">│</tspan>                    <tspan fill="#c5ff4a" font-weight="bold">SCORECARD</tspan>                   <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="58"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#c5ff4a">──────────────────────────────────────────────</tspan><tspan fill="#c5ff4a">│</tspan></text>
-    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">##########</tspan><tspan fill="#d0d7de">────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 69/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
+    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">##########</tspan><tspan fill="#d0d7de">────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 70/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="92"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Open Source   </tspan>[<tspan fill="#c5f">#######</tspan><tspan fill="#d0d7de">───────</tspan>] <tspan fill="#c5f" font-weight="bold"> 51/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="109"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">####</tspan><tspan fill="#d0d7de">──────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold"> 25/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="126"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#c5ff4a">#####</tspan><tspan fill="#d0d7de">─────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 36/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
@@ -975,7 +975,7 @@
     <text x="20" y="24"><tspan fill="#c5ff4a">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="41"><tspan fill="#c5ff4a">│</tspan>                    <tspan fill="#c5ff4a" font-weight="bold">SCORECARD</tspan>                   <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="58"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#c5ff4a">──────────────────────────────────────────────</tspan><tspan fill="#c5ff4a">│</tspan></text>
-    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">###########</tspan><tspan fill="#d0d7de">───</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 80/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
+    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">###########</tspan><tspan fill="#d0d7de">───</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 81/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="92"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Open Source   </tspan>[<tspan fill="#c5f">########</tspan><tspan fill="#d0d7de">──────</tspan>] <tspan fill="#c5f" font-weight="bold"> 60/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="109"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">####</tspan><tspan fill="#d0d7de">──────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold"> 29/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="126"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#c5ff4a">######</tspan><tspan fill="#d0d7de">────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 42/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
@@ -991,7 +991,7 @@
     <text x="20" y="24"><tspan fill="#c5ff4a">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="41"><tspan fill="#c5ff4a">│</tspan>                    <tspan fill="#c5ff4a" font-weight="bold">SCORECARD</tspan>                   <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="58"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#c5ff4a">──────────────────────────────────────────────</tspan><tspan fill="#c5ff4a">│</tspan></text>
-    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">############</tspan><tspan fill="#d0d7de">──</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 86/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
+    <text x="20" y="75"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Activity      </tspan>[<tspan fill="#c5ff4a">############</tspan><tspan fill="#d0d7de">──</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 87/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="92"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Open Source   </tspan>[<tspan fill="#c5f">#########</tspan><tspan fill="#d0d7de">─────</tspan>] <tspan fill="#c5f" font-weight="bold"> 64/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="109"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Community     </tspan>[<tspan fill="#ffbd2e">####</tspan><tspan fill="#d0d7de">──────────</tspan>] <tspan fill="#ffbd2e" font-weight="bold"> 31/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
     <text x="20" y="126"><tspan fill="#c5ff4a">│</tspan>  <tspan fill="#e5e5e5">Consistency   </tspan>[<tspan fill="#c5ff4a">######</tspan><tspan fill="#d0d7de">────────</tspan>] <tspan fill="#c5ff4a" font-weight="bold"> 45/100</tspan>        <tspan fill="#c5ff4a">│</tspan></text>
@@ -1283,7 +1283,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 128.12408169532793;
+        stroke-dashoffset: 128.0898396775492;
       }
     }
   
@@ -1310,7 +1310,7 @@
 </style>
 <svg fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="descId" x="16" y="44" width="364" height="150" preserveAspectRatio="xMinYMin meet" viewBox="0 0 467 195">
         <title id="titleId">dolly's GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 2, Total Commits in 2026 : 440, Total PRs: 178, Total Issues: 131, Contributed to (last year): 26</desc>
+        <desc id="descId">Total Stars Earned: 2, Total Commits in 2026 : 441, Total PRs: 178, Total Issues: 131, Contributed to (last year): 26</desc>
         
 
         
@@ -1389,7 +1389,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >440</text>
+      >441</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -1506,7 +1506,7 @@
                 <!-- Total Contributions big number -->
                 <g transform='translate(82.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#FEFEFE' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.6s'>
-                        783
+                        784
                     </text>
                 </g>
 
@@ -1535,7 +1535,7 @@
                 <!-- Current Streak range -->
                 <g transform='translate(247.5, 145)'>
                     <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#9E9E9E' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.9s'>
-                        Dec 15, 2026
+                        Dec 15, 2026 - Dec 16, 2026
                     </text>
                 </g>
 
@@ -1552,7 +1552,7 @@
                 <!-- Current Streak big number -->
                 <g transform='translate(247.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#FEFEFE' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='animation: currstreak 0.6s linear forwards'>
-                        1
+                        2
                     </text>
                 </g>
 
@@ -1606,28 +1606,28 @@
     </g>
   
 
-    <g transform="translate(4, 1024)" id="widget-widget_projects_showcase_01">
+    <g transform="translate(4, 1024)" id="widget-widget_projects_html_01">
 
       
           <style>
-            @keyframes typewriter-clip-widget_projects_showcase_01-21 {
+            @keyframes typewriter-clip-widget_projects_html_01-21 {
               from { width: 0; }
               to { width: 792px; }
             }
-            #widget-widget_projects_showcase_01 .typewriter-target {
-              animation: typewriter-clip-widget_projects_showcase_01-21 1500ms linear 120ms both;
+            #widget-widget_projects_html_01 .typewriter-target {
+              animation: typewriter-clip-widget_projects_html_01-21 1500ms linear 0ms both;
             }
           </style>
         
       
-      <rect class="" x="0" y="0" width="792" height="640" fill="transparent" stroke="#c5ff4a" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="792" height="600" fill="transparent" stroke="#c5ff4a" stroke-width="1" rx="0" />
       
       
-          <clipPath id="typewriter-clip-widget_projects_showcase_01-21">
-            <rect class="typewriter-target" x="0" y="0" width="0" height="640" />
+          <clipPath id="typewriter-clip-widget_projects_html_01-21">
+            <rect class="typewriter-target" x="0" y="0" width="0" height="600" />
           </clipPath>
-          <g clip-path="url(#typewriter-clip-widget_projects_showcase_01-21)">
-            <text x="24" y="36" font-family="'Inter Tight', sans-serif" font-size="14" fill="#e5e5e5">PROJECTS-SHOWCASE</text>
+          <g clip-path="url(#typewriter-clip-widget_projects_html_01-21)">
+            <text x="24" y="36" font-family="'Inter Tight', sans-serif" font-size="14" fill="#e5e5e5">CUSTOM-HTML</text>
           </g>
         
   
