@@ -373,3 +373,54 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=13&duration=2200&pause=900&color=C5FF4A&center=true&vCenter=true&width=650&height=28&lines=%3E+3+WINS.+18+FINALS.+COUNTLESS+BUILDS.;%3E+THE+NEXT+TROPHY+IS+STILL+LOADING...+%E2%96%8C" alt="Achievement Archive Footer"/>
 </p>
+<!-- =============================================================== -->
+<!--                    06. CONNECTIONS / TELEMETRY                   -->
+<!-- =============================================================== -->
+
+<br/>
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=16&duration=2200&pause=1000&color=C5FF4A&vCenter=true&width=600&height=30&lines=%3E+06.+CONNECTIONS+%2F%2F+TELEMETRY+%E2%96%8C" alt="Connections and Telemetry"/>
+</p>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="in/dolly-sharma-354b15328">
+        <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="mailto:hey.dollysharma25@gmail.com">
+        <img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-C5FF4A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=242424" alt="Email"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://discord.com/users/1233855268308390060">
+        <img src="https://img.shields.io/badge/DISCORD-FIND_ME-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/codedbydollys10">
+        <img src="https://img.shields.io/badge/GITHUB-EXPLORE-FFFFFF?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=codedbydollys10&label=PROFILE+VIEWS&labelColor=242424&color=7F00FF&style=for-the-badge" alt="Profile Views"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/STATUS-BUILDING_IN_PROGRESS-242424?style=for-the-badge&labelColor=242424&color=000080" alt="Building in Progress"/>
+</p>
+
+<br/>
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=2200&pause=1000&color=C5FF4A&vCenter=true&width=1200&height=55&lines=%3E+echo+%22It's+not+about+the+destination+or+the+journey%3B+it's+about+the+company.%22" alt="Personal Quote"/>
+</p>
+
