@@ -82,7 +82,7 @@
 <!-- ================================================================= -->
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2200&pause=1000&color=C5FF4A&vCenter=true&width=500&height=30&lines=%3E+TECH_STACK+%2F%2F+MY+TOOLKIT" alt="Tech Stack" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=1200&color=C5FF4A&vCenter=true&width=800&height=35&lines=%3E+TECH_STACK+%2F%2F+MY+TOOLKIT" alt="Tech Stack" />
 </p>
 
 <br />
