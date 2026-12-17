@@ -9,13 +9,13 @@
       },
       "size": {
         "width": 796,
-        "height": 546
+        "height": 469
       },
       "config": {
         "accentColor": "#c5ff4a",
         "customTitle": "Surveillance Header",
         "customBio": "[ BUILDING | LEARNING | CONTRIBUTING | EXPLORING ]",
-        "secondaryColor": "#c5ff",
+        "secondaryColor": "#f0f0f0",
         "backgroundColor": "transparent",
         "hideBorder": false,
         "hideDecorations": false,
@@ -24,7 +24,8 @@
         "animationPreviewKey": 12,
         "animationDelay": 150,
         "quoteText": "> Computer Engineering student passionate about building intelligent systems, scalable web applications, and technology-driven solutions to real-world problems.       > I work across AI/ML and Full-Stack Development, with hands-on experience in IoT and hardware-integrated projects.                                                    > I actively contribute to open-source projects, collaborate with developer communities, and enjoy turning ideas into functional products.                           > Currently exploring startup opportunities, experimenting with new technologies, and looking to build something meaningful from the ground up.",
-        "roleTag": "AI/ML Engineer"
+        "roleTag": "AI/ML Engineer",
+        "textColor": "#ffffff"
       },
       "locked": false,
       "visible": true,
@@ -35,11 +36,11 @@
       "widgetId": "surveillance-feeds",
       "name": "Surveillance-feeds Widget",
       "position": {
-        "x": 4,
-        "y": 602
+        "x": 0,
+        "y": 528
       },
       "size": {
-        "width": 792,
+        "width": 796,
         "height": 202
       },
       "config": {
@@ -88,8 +89,8 @@
       "widgetId": "github-readme-stats",
       "name": "Github-readme-stats Widget",
       "position": {
-        "x": 4,
-        "y": 809
+        "x": 0,
+        "y": 738
       },
       "size": {
         "width": 396,
@@ -109,7 +110,7 @@
       "name": "Streak-stats Widget",
       "position": {
         "x": 400,
-        "y": 809
+        "y": 738
       },
       "size": {
         "width": 396,
@@ -145,10 +146,10 @@
   ],
   "globalStyles": {
     "backgroundColor": "transparent",
-    "textColor": "#ffffff",
+    "textColor": "#e5e5e5",
     "accentColor": "#c5ff4a",
     "borderColor": "#c5ff4a",
-    "fontFamily": "'Space Grotesk', sans-serif",
+    "fontFamily": "'JetBrains Mono', monospace",
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "light",
