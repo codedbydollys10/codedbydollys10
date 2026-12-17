@@ -24,12 +24,12 @@
         <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2500&pause=1000&color=E5E5E5&vCenter=true&width=500&height=45&lines=Wireless+mine+safety+%7C+Subsidence+Monitoring;Real-time+Sensors+%2B+Machine+Learning" alt="MineSentinel AI Description" />
       </p>
       <p align="left">
-        <img src="https://img.shields.io/badge/C%2B%2B-C5FF4A?style=flat-square&logo=cplusplus&logoColor=0D1117" />
-        <img src="https://img.shields.io/badge/Python-C5FF4A?style=flat-square&logo=python&logoColor=0D1117" />
-        <img src="https://img.shields.io/badge/ESP32-C5FF4A?style=flat-square&logo=espressif&logoColor=0D1117" />
-        <img src="https://img.shields.io/badge/NRF24L01-C5FF4A?style=flat-square" />
-        <img src="https://img.shields.io/badge/IoT-C5FF4A?style=flat-square" />
-        <img src="https://img.shields.io/badge/Machine_Learning-C5FF4A?style=flat-square" />
+        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=0D1117" />
+        <img src="https://img.shields.io/badge/Python-FFD43B?style=flat-square&logo=python&logoColor=0D1117" />
+        <img src="https://img.shields.io/badge/ESP32-A52A2A?style=flat-square&logo=espressif&logoColor=0D1117" />
+        <img src="https://img.shields.io/badge/NRF24L01-85CED1?style=flat-square" />
+        <img src="https://img.shields.io/badge/IoT- C3B1E1?style=flat-square" />
+        <img src="https://img.shields.io/badge/Machine_Learning-FF8000?style=flat-square" />
       </p>
     </td>
     <td width="50%" align="center" valign="top">
@@ -40,9 +40,9 @@
         <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2500&pause=1000&color=E5E5E5&vCenter=true&width=500&height=45&lines=Digital+Twin+for+Power+Grid+Infrastructure;Grid+Modelling+%7C+Simulation+%7C+Analysis" alt="GridTwin Description" />
       </p>
       <p align="left">
-        <img src="https://img.shields.io/badge/Python-C5FF4A?style=flat-square&logo=python&logoColor=0D1117" />
-        <img src="https://img.shields.io/badge/Digital_Twin-C5FF4A?style=flat-square" />
-        <img src="https://img.shields.io/badge/Simulation-C5FF4A?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-FFD43B?style=flat-square&logo=python&logoColor=0D1117" />
+        <img src="https://img.shields.io/badge/Digital_Twin-00FF00?style=flat-square" />
+        <img src="https://img.shields.io/badge/Simulation-85CED1?style=flat-square" />
       </p>
     </td>
   </tr>
@@ -56,9 +56,9 @@
         <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2500&pause=1000&color=E5E5E5&vCenter=true&width=500&height=45&lines=Beyond+Code+%7C+Behavioural+Intelligence;AI-powered+Cognitive+Assessment+Platform" alt="MindCode Description" />
       </p>
       <p align="left">
-        <img src="https://img.shields.io/badge/TypeScript-C5FF4A?style=flat-square&logo=typescript&logoColor=0D1117" />
-        <img src="https://img.shields.io/badge/AI-C5FF4A?style=flat-square" />
-        <img src="https://img.shields.io/badge/Full_Stack-C5FF4A?style=flat-square" />
+        <img src="https://img.shields.io/badge/TypeScript-61DAFB?style=flat-square&logo=typescript&logoColor=0D1117" />
+        <img src="https://img.shields.io/badge/AI-F33A6A?style=flat-square" />
+        <img src="https://img.shields.io/badge/Full_Stack-00008B4?style=flat-square" />
       </p>
     </td>
     <td width="50%" align="center" valign="top">
@@ -69,9 +69,9 @@
         <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2500&pause=1000&color=E5E5E5&vCenter=true&width=500&height=45&lines=News+Meets+Gamification+%7C+AI+Powered;Quizzes+%7C+Predictions+%7C+Current+Affairs" alt="NewsQuest Description" />
       </p>
       <p align="left">
-        <img src="https://img.shields.io/badge/TypeScript-C5FF4A?style=flat-square&logo=typescript&logoColor=0D1117" />
-        <img src="https://img.shields.io/badge/JavaScript-C5FF4A?style=flat-square&logo=javascript&logoColor=0D1117" />
-        <img src="https://img.shields.io/badge/REST_API-C5FF4A?style=flat-square" />
+        <img src="https://img.shields.io/badge/TypeScript-61DAFB?style=flat-square&logo=typescript&logoColor=0D1117" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0D1117" />
+        <img src="https://img.shields.io/badge/REST_API-65FF33?style=flat-square" />
       </p>
     </td>
   </tr>
