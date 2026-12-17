@@ -145,10 +145,10 @@
   ],
   "globalStyles": {
     "backgroundColor": "transparent",
-    "textColor": "#e5e5e5",
+    "textColor": "#ffffff",
     "accentColor": "#c5ff4a",
     "borderColor": "#c5ff4a",
-    "fontFamily": "'JetBrains Mono', monospace",
+    "fontFamily": "'Space Grotesk', sans-serif",
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "light",
