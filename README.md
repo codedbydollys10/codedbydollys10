@@ -9,11 +9,9 @@
     src="https://raw.githubusercontent.com/codedbydollys10/codedbydollys10/gitascii/profiles/default/dark.svg"
     width="100%">
 </picture>
-
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=1200&color=C5FF4A&vCenter=true&width=800&height=35&lines=%3E+PROJECTS+%2F%2F+FEATURED+ENGINEERING+BLUEPRINTS" alt="Projects Header" />
 </p>
-
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
