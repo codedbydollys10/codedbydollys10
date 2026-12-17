@@ -203,3 +203,173 @@
 </table>
 
 <br />
+<!-- =============================================================== -->
+<!--                 ACHIEVEMENTS // TROPHY ARCHIVE                   -->
+<!-- =============================================================== -->
+
+<a id="achievements"></a>
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=16&duration=2200&pause=1000&color=C5FF4A&vCenter=true&width=650&height=28&lines=%3E+ACHIEVEMENTS+%2F%2F+MILESTONES+%E2%96%8C" alt="Achievements"/>
+</p>
+
+<!-- ================= TROPHY DASHBOARD ================= -->
+
+<table width="100%" border="1" bordercolor="#52652C" cellpadding="12">
+  <tr>
+    <!-- HALL OF FAME -->
+    <td width="25%" align="center" valign="middle" bgcolor="#101810">
+      <h1>🏆</h1>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=14&duration=1800&pause=800&color=C5FF4A&center=true&vCenter=true&width=210&height=25&lines=HALL+OF+FAME" alt="Hall of Fame"/>
+      <br/>
+      <sub>TROPHY ARCHIVE </sub>
+    </td>
+    <!-- HACKATHON WINS -->
+    <td width="25%" align="center" valign="middle" bgcolor="#111A12">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&duration=1500&pause=700&color=C5FF4A&center=true&vCenter=true&width=150&height=42&lines=03%C3%97" alt="3 Wins"/>
+      <br/>
+      <b>HACKATHON WINS</b>
+      <br/>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=11&duration=1800&pause=700&color=A8C98A&center=true&vCenter=true&width=190&height=20&lines=COMPETITIVE+VICTORIES" alt="Competitive Victories"/>
+    </td>
+    <!-- FINALIST -->
+    <td width="25%" align="center" valign="middle" bgcolor="#101820">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&duration=1500&pause=700&color=45D6FF&center=true&vCenter=true&width=150&height=42&lines=18%C3%97" alt="18 Finalist"/>
+      <br/>
+      <b>HACKATHON FINALIST</b>
+      <br/>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=11&duration=1800&pause=700&color=78CDE8&center=true&vCenter=true&width=190&height=20&lines=NATIONAL+%26+STATE-LEVEL" alt="National and State Level"/>
+    </td>
+    <!-- HULT PRIZE -->
+<!-- HULT PRIZE -->
+<td width="25%" align="center" valign="middle" bgcolor="#1A1510">
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&duration=1500&pause=700&color=FFC857&center=true&vCenter=true&width=180&height=42&lines=11TH" alt="11th Position"/>
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=800&size=16&duration=1800&pause=800&color=FFFFFF&center=true&vCenter=true&width=210&height=28&lines=HULT+PRIZE" alt="Hult Prize"/>
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=11&duration=1800&pause=700&color=E5B96B&center=true&vCenter=true&width=210&height=20&lines=GLOBAL+RECOGNITION" alt="Global Recognition"/>
+
+</td>
+</table>
+
+<br/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=13&duration=2000&pause=900&color=C5FF4A&center=true&vCenter=true&width=600&height=24&lines=%3E+01.+GLOBAL+%26+NATIONAL+RECOGNITION" alt="Global and National Recognition"/>
+</p>
+
+<!-- GLOBAL + NATIONAL ACHIEVEMENTS -->
+<table width="100%" border="1" bordercolor="#30363D" cellpadding="8">
+  <tr>
+    <!-- HULT PRIZE IMAGE -->
+    <td width="15%" align="center" valign="middle">
+      <a href="assets/achievements/hult-prize.jpg">
+        <img src="assets/achievements/hult-prize.jpg" width="125" alt="Hult Prize Certificate"/>
+      </a>
+    </td>
+    <!-- HULT PRIZE DETAILS -->
+    <td width="35%" valign="middle">
+      <b>🏆 HULT PRIZE · IIT BOMBAY</b><br/>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=12&duration=2000&pause=800&color=C5FF4A&vCenter=true&width=330&height=22&lines=11TH+POSITION+%7C+TOP+20+TEAMS" alt="11th Position - Top 20 Teams"/><br/>
+      <sub>🌍 2,500+ Participants · 6+ Countries</sub><br/>
+      <sub>Global Entrepreneurship Bootcamp 2025</sub><br/>
+      <sub><a href="assets/achievements/hult-prize.jpg">[ VIEW CERTIFICATE ↗ ]</a></sub>
+    </td>
+    <!-- BUILD WITH BHARAT IMAGE -->
+    <td width="15%" align="center" valign="middle">
+      <a href="assets/achievements/build-bharat.jpg">
+        <img src="assets/achievements/build-bharat.jpg" width="125" alt="Build With Bharat Certificate"/>
+      </a>
+    </td>
+    <!-- BUILD WITH BHARAT DETAILS -->
+    <td width="35%" valign="middle">
+      <b>🇮🇳 BUILD WITH BHARAT 2.0</b><br/>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=12&duration=2000&pause=800&color=C5FF4A&vCenter=true&width=330&height=22&lines=SEMI-FINALIST+%7C+TEAM+STARK" alt="Semi-Finalist - Team Stark"/><br/>
+      <sub>National-Level Hackathon</sub><br/>
+      <sub>📍 NIT Delhi · 13–14 September 2026</sub><br/>
+      <sub><a href="assets/achievements/build-bharat.jpg">[ VIEW CERTIFICATE ↗ ]</a></sub>
+    </td>
+  </tr>
+
+  <tr>
+    <!-- FOSSEE IMAGE -->
+    <td width="15%" align="center" valign="middle">
+      <a href="assets/achievements/fossee.jpg">
+        <img src="assets/achievements/fossee.jpg" width="125" alt="FOSSEE Certificate"/>
+      </a>
+    </td>
+    <!-- FOSSEE DETAILS -->
+    <td width="35%" valign="middle">
+      <b>🚀 FOSSEE · IIT BOMBAY</b><br/>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=12&duration=2000&pause=800&color=C5FF4A&vCenter=true&width=330&height=22&lines=TOP+25+IN+INDIA" alt="Top 25 in India"/><br/>
+      <sub>FOSSEE Open Hardware</sub><br/>
+      <sub>National-Level Recognition · Team Achievement</sub><br/>
+      <sub><a href="assets/achievements/fossee.jpg">[ VIEW CERTIFICATE ↗ ]</a></sub>
+    </td>
+    <!-- WOMEN WHO MASTER IMAGE -->
+    <td width="15%" align="center" valign="middle">
+      <a href="assets/achievements/woman-who-master.jpg">
+        <img src="assets/achievements/woman-who-master.jpg" width="125" alt="Women Who Master Certificate"/>
+      </a>
+    </td>
+    <!-- WOMEN WHO MASTER DETAILS -->
+    <td width="35%" valign="middle">
+      <b>🌟 WOMEN WHO MASTER · 2026</b><br/>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=12&duration=2000&pause=800&color=C5FF4A&vCenter=true&width=330&height=22&lines=CERTIFICATE+OF+EXCELLENCE" alt="Certificate of Excellence"/><br/>
+      <sub>Women Who Master Hackathon</sub><br/>
+      <sub>Logitech × Aspire For Her · Selected from 129K+ participants</sub><br/>
+      <sub><a href="assets/achievements/woman-who-master.jpg">[ VIEW CERTIFICATE ↗ ]</a></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=13&duration=2000&pause=900&color=C5FF4A&center=true&vCenter=true&width=600&height=24&lines=%3E+02.+SOCIAL+INNOVATION+%26+OPEN+SOURCE" alt="Social Innovation and Open Source"/>
+</p>
+
+<!-- SOCIAL INNOVATION + OPEN SOURCE -->
+<table width="100%" border="1" bordercolor="#30363D" cellpadding="8">
+  <tr>
+    <!-- SAMADHAN IMAGE -->
+    <td width="15%" align="center" valign="middle">
+      <a href="assets/achievements/upay-samadhan.jpg">
+        <img src="assets/achievements/upay-samadhan.jpg" width="125" alt="Samadhan Certificate"/>
+      </a>
+    </td>
+    <!-- SAMADHAN DETAILS -->
+    <td width="35%" valign="middle">
+      <b>🏅 SAMADHAN 2026–27 · UPAY</b><br/>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=12&duration=2000&pause=800&color=C5FF4A&vCenter=true&width=330&height=22&lines=TOP+6+TEAMS+%7C+COLLEGE+REPRESENTATION" alt="Top 6 Teams - College Representation"/><br/>
+      <sub>Shree L. R. Tiwari College of Engineering</sub><br/>
+      <sub>UPAY × NSS · IIT Bombay · 18 October 2026</sub><br/>
+      <sub><a href="assets/achievements/upay-samadhan.jpg">[ VIEW CERTIFICATE ↗ ]</a></sub>
+    </td>
+    <!-- GSSOC IMAGE -->
+    <td width="15%" align="center" valign="middle">
+      <a href="assets/achievements/gssoc-badges.png">
+        <img src="assets/achievements/gssoc-badges.png" width="125" alt="GirlScript Summer of Code Badges"/>
+      </a>
+    </td>
+    <!-- GSSOC DETAILS -->
+    <td width="35%" valign="middle">
+      <b>💎 GIRLSCRIPT SUMMER OF CODE 2026</b><br/>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=12&duration=2000&pause=800&color=C5FF4A&vCenter=true&width=330&height=22&lines=15+BADGES+EARNED" alt="15 Badges Earned"/><br/>
+      <sub>Champion · Legend · Elite · Prolific</sub><br/>
+      <sub>Power Contributor · Rising Star · Code Warrior</sub><br/>
+      <sub><a href="assets/achievements/gssoc-badges.png">[ VIEW ALL BADGES ↗ ]</a></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=13&duration=2200&pause=900&color=C5FF4A&center=true&vCenter=true&width=650&height=28&lines=%3E+3+WINS.+18+FINALS.+COUNTLESS+BUILDS.;%3E+THE+NEXT+TROPHY+IS+STILL+LOADING...+%E2%96%8C" alt="Achievement Archive Footer"/>
+</p>
