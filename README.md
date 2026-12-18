@@ -330,8 +330,8 @@
 
 <br/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=13&duration=2000&pause=900&color=C5FF4A&center=true&vCenter=true&width=600&height=24&lines=%3E+02.+SOCIAL+INNOVATION+%26+OPEN+SOURCE" alt="Social Innovation and Open Source"/>
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=13&duration=2000&pause=900&color=C5FF4A&left=true&vLeft=true&width=600&height=24&lines=%3E+02.+SOCIAL+INNOVATION+%26+OPEN+SOURCE" alt="Social Innovation and Open Source"/>
 </p>
 
 <!-- SOCIAL INNOVATION + OPEN SOURCE -->
