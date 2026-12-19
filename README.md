@@ -240,7 +240,6 @@
       <br/>
       <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=11&duration=1800&pause=700&color=78CDE8&center=true&vCenter=true&width=190&height=20&lines=NATIONAL+%26+STATE-LEVEL" alt="National and State Level"/>
     </td>
-    <!-- HULT PRIZE -->
 <!-- HULT PRIZE -->
 <td width="25%" align="center" valign="middle" bgcolor="#1A1510">
 
