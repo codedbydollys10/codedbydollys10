@@ -134,7 +134,6 @@
   </tr>
 
   <tr>
-    <!-- DATABASES -->
     <td width="50%" valign="top">
       <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=13&duration=1800&pause=800&color=C5FF4A&vCenter=true&width=350&height=22&lines=%3E+DATABASES" alt="Databases" />
       <br /><br />
