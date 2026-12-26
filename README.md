@@ -268,7 +268,6 @@
         <img src="assets/achievements/hult-prize.jpg" width="125" alt="Hult Prize Certificate"/>
       </a>
     </td>
-    <!-- HULT PRIZE DETAILS -->
     <td width="35%" valign="middle">
       <b>🏆 HULT PRIZE · IIT BOMBAY</b><br/>
       <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=12&duration=2000&pause=800&color=C5FF4A&vCenter=true&width=330&height=22&lines=11TH+POSITION+%7C+TOP+20+TEAMS" alt="11th Position - Top 20 Teams"/><br/>
